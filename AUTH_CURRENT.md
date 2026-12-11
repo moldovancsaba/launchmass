@@ -1,6 +1,6 @@
 # Authentication Guide - launchmass
 
-**Version: 1.23.14**
+**Version: 1.23.15**
 **Last Updated:** 2026-08-12T14:53:41.000Z
 **Auth System:** OAuth 2.0 / OpenID Connect (v1.7.0+)  
 **Primary Library:** `lib/auth-oauth.js`
@@ -352,6 +352,8 @@ export default withOrgPermission('cards.write', async (req, res) => {
 ## Logout Flow
 
 ### Server-Side Logout
+
+The SSO logout URL carries `client_id` and `post_logout_redirect_uri` (`getSsoLogoutUrl()` in `lib/auth-oauth.js`).
 
 ```javascript
 // pages/api/auth/logout.js

@@ -10,7 +10,7 @@
  * Strategic: Two-phase logout ensures both local and SSO sessions are cleared
  */
 
-import { logoutOAuth } from '../../../lib/auth-oauth.js';
+import { getSsoLogoutUrl, logoutOAuth } from '../../../lib/auth-oauth.js';
 
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
@@ -35,12 +35,9 @@ export default async function handler(req, res) {
     
     // WHAT: Still return SSO logout URL even on error
     // WHY: User should be able to logout even if something fails
-    const ssoServerUrl = process.env.SSO_SERVER_URL || 'https://sso.doneisbetter.com';
-    const postLogoutRedirectUri = encodeURIComponent('https://launchmass.doneisbetter.com');
-    
     return res.status(200).json({
       success: true,
-      redirectUrl: `${ssoServerUrl}/api/oauth/logout?post_logout_redirect_uri=${postLogoutRedirectUri}`,
+      redirectUrl: getSsoLogoutUrl(),
     });
   }
 }

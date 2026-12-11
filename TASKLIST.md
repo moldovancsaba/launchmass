@@ -1,10 +1,10 @@
 # Task List - launchmass
 
-**Version: 1.23.14**
+**Version: 1.23.15**
 
 ## Completed Tasks
 
-### ✅ v1.23.14 — API: Optional limit/offset pagination on GET /api/cards (Completed 2026-08-12T16:54:31.000Z, closes #22)
+### ✅ v1.23.15 — API: Optional limit/offset pagination on GET /api/cards (Completed 2026-08-12T16:54:31.000Z, closes #22)
 - ✅ `pages/api/cards/index.js` GET branch: added optional `limit`/`offset` query
       params, parsed after the existing org-context 400 guard. `limit` must be a
       finite number `> 0` (capped at `MAX_LIMIT = 500`) or it — along with any

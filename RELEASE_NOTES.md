@@ -1,5 +1,15 @@
 # Release Notes - launchmass
 
+## [v1.23.15] — 2026-12-11T00:00:00.000Z
+
+### Fix: sign-out tells SSO which app is signing out (Closes #67)
+
+The SSO logout URL now carries `client_id` (from `SSO_CLIENT_ID`) next to the unchanged
+`post_logout_redirect_uri`, so SSO can match the return address against this app's
+registered list. Built in one place (`getSsoLogoutUrl()` in `lib/auth-oauth.js`). The
+browser-side fallback in `components/Header.jsx`, used only when the logout API call
+itself fails, is unchanged.
+
 ## [v1.23.14] — 2026-08-12T16:54:31.000Z
 
 ### API: Optional pagination contract on the card listing endpoint (Closes #22)
