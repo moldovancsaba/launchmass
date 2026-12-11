@@ -1,6 +1,6 @@
 # System Architecture - launchmass
 
-**Version: 1.23.15**
+**Version: 1.23.16**
 
 ## Overview
 
@@ -173,7 +173,7 @@ launchmass is a Next.js application featuring a mobile-first grid interface with
 
 #### MongoDB Integration (`lib/db.js`)
 - **Role**: Database connection and connection pooling
-- **Dependencies**: MongoDB driver v6.18.0
+- **Dependencies**: MongoDB driver v7.10.0
 - **Status**: Active - Persistent data storage
 - **Configuration**: 
   - Connection pooling for development/production environments

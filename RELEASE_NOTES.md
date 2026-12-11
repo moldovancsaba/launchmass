@@ -1,5 +1,12 @@
 # Release Notes - launchmass
 
+## [v1.23.16] — 2026-12-11T00:00:00.000Z
+
+### Security: MongoDB driver 6.18.0 → 7.10.0
+
+Moves past three published advisories on the old driver (one critical, one high, one
+medium). No application code changed. Nothing changes for users.
+
 ## [v1.23.15] — 2026-12-11T00:00:00.000Z
 
 ### Fix: sign-out tells SSO which app is signing out (Closes #67)
